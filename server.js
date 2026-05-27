@@ -13,7 +13,7 @@ app.get('/api/binance', async (req, res) => {
     try {
         const { symbol, interval, limit } = req.query;
         const url = `https://data-api.binance.vision/api/v3/klines?symbol=${symbol}&interval=${interval}&limit=${limit}`;
-    }
+        
         const response = await axios.get(url);
         res.json(response.data);
     } catch (error) {
